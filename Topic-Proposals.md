@@ -9,6 +9,13 @@ As the world of technology advances, so will cyberattacks and as they do so, it 
 Logs can be a very useful tool for discovering issues, keeping track of data, and importantly maintaining a secure system. We wish to take that a step further. We plan to create an intrusion detection system that is efficient at deciphering any attacks in a timely manner through the use of an Syslog + Window Event Forwarding or Wazuh central log collection system. Through this we will simulate attacks to test our detection system while maintaining that we avoid any false positives or even worse any false negatives. If anything is found it will alert the dashboard with alerts and evidence to ensure that the user understands the issue. In the end we will have an effective intrusion detection system that primarily focuses on detecting, identifying, and alerting the victim.
 
 ### Scope
+* Create a simulated bruteforce intrusion event.
+* Examine the logs of the event by creating a custom IDS.
+* Build Syslog or Wazuh server.
+* Configure hosts to forward logs.
+* Create detection rules and set alert quality.
+* Create and set evidence trail alerts.
+* Outline suspicious events.
 
 ### References
 *
