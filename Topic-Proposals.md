@@ -18,9 +18,10 @@ Logs can be a very useful tool for discovering issues, keeping track of data, an
 * Outline suspicious events.
 
 ### References
-*
-*
-*
+* https://www.microsoft.com/en-us/security/business/security-101/what-is-siem
+* https://www.ibm.com/think/topics/siem
+* https://www.exabeam.com/explainers/log-management/what-is-log-analysis-process-techniques-and-best-practices/
+* https://attack.mitre.org/techniques/enterprise/
 
 ## Ransomware behavior monitoring (safe simulation)
 
