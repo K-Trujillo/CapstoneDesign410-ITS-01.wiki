@@ -37,6 +37,7 @@ A research project on the history of ransomware attacks that will allow us to de
 * Rapid I/O log detection (this is an alert that warns the organization that it belongs to that there are rapid file changes being made which is a clear sign of ransomware or malicious activity)
 
 ### References
-*
-*
-*
+* https://www.sentinelone.com/blog/build-your-own-ransomware-project-root-behind-enemy-lines-part-2/
+* https://github.com/JoseAngelGarciaSanchez/ransomware
+* https://objectfirst.com/guides/ransomware/ransomware-defense-strategy/
+* https://www.varonis.com/blog/ransomware-statistics
