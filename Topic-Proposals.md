@@ -31,6 +31,10 @@ Ransomware attacks are one of the most common threats to cybersecurity across th
 A research project on the history of ransomware attacks that will allow us to develop enough of an understanding of ransomware attacks that our group is able to create a closed simulation of a ransomware attack.
 
 ### Scope
+* Simulate a benign ransomware attack on a user's device. 
+* Rapid file enumeration on a shared drive (Simulates a closed network that can contains a uninvited user who has access to data that they shouldn’t have)
+* Randsome note/alert
+* Rapid I/O log detection (this is an alert that warns the organization that it belongs to that there are rapid file changes being made which is a clear sign of ransomware or malicious activity)
 
 ### References
 *
