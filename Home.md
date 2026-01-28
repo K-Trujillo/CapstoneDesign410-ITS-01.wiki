@@ -2,7 +2,7 @@
 Wiki
 
 ## Capstone Topic Ideas
-The two topic ideas for Capstone
+[[Topic Proposals]]
 
 ## Literature Review
 Literature for chosen topics
