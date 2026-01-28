@@ -23,3 +23,19 @@ https://objectfirst.com/guides/ransomware/ransomware-defense-strategy/
 ```
 https://www.varonis.com/blog/ransomware-statistics
 ```
+What you simulate:  
+Rapid file enumeration on a shared drive  
+
+“Encryption-like” change (safe version): copy files to a new folder and rename extensions (no real cryptography), then leave originals intact OR remove them knowing you’ll revert via snapshot
+
+Drop a ransom note on desktop + share
+
+Create a burst of file I/O + process activity your detectors can catch
+
+What your team learns:
+
+Baseline vs incident file activity
+
+Detecting mass rename/write events, suspicious child processes, and note drop patterns
+
+Incident response steps: isolate host, restore from snapshot, validate backups
