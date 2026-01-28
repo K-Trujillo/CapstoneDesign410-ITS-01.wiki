@@ -1,5 +1,7 @@
 # Topic Proposals for Capstone 2026
 
+***
+
 ## “Intrusion from logs” mini-SIEM case study
 
 ### Problem Statement
@@ -22,6 +24,10 @@ Logs can be a very useful tool for discovering issues, keeping track of data, an
 * https://www.ibm.com/think/topics/siem
 * https://www.exabeam.com/explainers/log-management/what-is-log-analysis-process-techniques-and-best-practices/
 * https://attack.mitre.org/techniques/enterprise/
+
+
+***
+
 
 ## Ransomware behavior monitoring (safe simulation)
 
