@@ -28,7 +28,7 @@ Logs can be a very useful tool for discovering issues, keeping track of data, an
 Ransomware attacks are one of the most common threats to cybersecurity across the world. In 2025, the average payment for ransomware attacks was just over one million dollars and in 2023, the world as a whole recorded over 310 million ransomware attacks. What is a ransomware attack? What happens to an organisation while it is undergoing a ransomware attack? How can an organisation stop or prevent ransomware attacks?
 
 ### Solution
-A research project on the history of ransomware attacks that will allow us to develop enough of an understanding of ransomware attacks that our group is able to create a closed simulation of a ransomware attack.
+A research project on the history of ransomware attacks that will allow us to develop enough of an understanding of ransomware attacks that our group is able to create a closed simulation of a ransomware attack. The simulation of an attack is the least important part because what we are trying to do is encounter and come up with a solution for the ransomware attack. The true test will be how we go about dealing with the ransomware attack, just as a company would in the real situation.
 
 ### Scope
 * Simulate a benign ransomware attack on a user's device. 
