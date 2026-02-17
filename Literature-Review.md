@@ -28,8 +28,3 @@ WannaLaugh is an educational study of how ransomware that utilises Python contro
 8. https://www.isaca.org/resources/white-papers/2023/blueprint-for-ransomware-defense
 9. https://academic.oup.com/cybersecurity/article/10/1/tyae013/7723878?login=true
 10. https://www.mdpi.com/2078-2489/15/8/484
-11. Diamantopoulos, Dionysios, et al. “WannaLaugh: A Configurable Ransomware Emulator - Learning to Mimic Malicious Storage Traces.” Proceedings of the 17th ACM International Systems and Storage Conference on ZZZ, ACM, Sept. 2024, pp. 118–31. Crossref, doi:10.1145/3688351.3689163.
-(Diamantopoulos et al.)
-language
-12. Gu, James, et al. “Design and Implementation of a Controlled Ransomware Framework for Educational Purposes Using Flutter Cryptographic APIs on Desktop PCs and Android Devices.” ArXiv.Org e-Print Archive, ArXiv, 16 Aug. 2025, https://arxiv.org/html/2508.11939v1.
-(Gu et al.)
