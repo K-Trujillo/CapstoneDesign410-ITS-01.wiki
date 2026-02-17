@@ -5,7 +5,7 @@ Wiki
 [[Topic Proposals]]
 
 ## Literature Review
-Literature for chosen topics
+[[Literature Review]]
 
 ## Methodology
 What to do and how to do it
