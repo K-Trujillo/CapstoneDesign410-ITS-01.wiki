@@ -7,3 +7,11 @@
 ## References:
 1. https://www.varonis.com/blog/ransomware-statistics
 2. https://objectfirst.com/guides/ransomware/ransomware-defense-strategy/
+3. https://www.mdpi.com/2504-2289/7/3/143
+4. https://academic.oup.com/cybersecurity/article/6/1/tyaa023/6047253?login=true
+5. https://pmc.ncbi.nlm.nih.gov/articles/PMC8463105/
+6. https://www.researchgate.net/publication/347958333_An_empirical_study_of_ransomware_attacks_on_organizations_an_assessment_of_severity_and_salient_factors_affecting_vulnerability
+7. https://www.researchgate.net/publication/325777408_Ransomware_Evolution_Target_and_Safety_Measures
+8. https://www.isaca.org/resources/white-papers/2023/blueprint-for-ransomware-defense
+9. https://academic.oup.com/cybersecurity/article/10/1/tyae013/7723878?login=true
+10. https://www.mdpi.com/2078-2489/15/8/484
