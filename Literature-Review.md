@@ -8,7 +8,7 @@ What to pay attention to?
 This states that even though this work was beneficial, our work is still going to be necessary.
 * References
 
-### Paragraphs should be structured with a few sentances explaining what the piece of literature is about and the a few more sentances saying how it connects to our project and why it is important 
+### Paragraphs should be structured with a few sentences explaining what the piece of literature is about and a few more sentences saying how it connects to our project and why it is important. 4-5 sentences
 ## Controlled Ransomware Attack Literature:
 Ransomware is a type of cyber attack that has been around since before the 90's. 
 When it comes to educationally designed ransomware experiments, there are a few similar projects well-documented. For the most part, these experiments only have surface level affects on their targets. Their tests only deny access to files to allow the testers to detect the ransomware for research. For our project, we will be extending our reach further to things like privilege escalation, lateral movement across the environment and changing access for other users.   
