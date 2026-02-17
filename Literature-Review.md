@@ -8,6 +8,7 @@ What to pay attention to?
 This states that even though this work was beneficial, our work is still going to be necessary.
 * References
 ***
+When it comes to educationally designed ransomware experiments, there are a few similar projects well-documented. For the most part, these experiments only have surface level affects on their targets. For our project, we will be extending our reach further to things like privilege escalation, lateral movement across the environment and changing access.  
 
 ## Ransomware behavior monitoring
 
