@@ -1,5 +1,12 @@
 # Literature Review
 
+What to pay attention to?
+* There is an introductory paragraph  
+* Then every major work has its own paragraph  
+* At the end of every paragraph that summarizes a major previous work, a sentence states why it is not an obstacle to our work. For instance:
+"The work was beneficial as it conducted actual operations on the web browsers. However, the forensic aspect of the storage was not covered."
+This states that even though this work was beneficial, our work is still going to be necessary.
+* References
 ***
 
 ## Ransomware behavior monitoring
