@@ -7,12 +7,11 @@ What to pay attention to?
 "The work was beneficial as it conducted actual operations on the web browsers. However, the forensic aspect of the storage was not covered."
 This states that even though this work was beneficial, our work is still going to be necessary.
 * References
-***
+## Controlled Ransomware Attack Literature:
 Ransomware is a type of cyber attack that has been around since before the 90's. 
 When it comes to educationally designed ransomware experiments, there are a few similar projects well-documented. For the most part, these experiments only have surface level affects on their targets. Their tests only deny access to files to allow the testers to detect the ransomware for research. For our project, we will be extending our reach further to things like privilege escalation, lateral movement across the environment and changing access for other users.   
 
 WannaLaugh is an educational study of how ransomware that utilises Python controls to change access to the source code on Android. James Gu, Ahmed Sartaj, Mohammed Akram Taher Khan and Rashid Hussain Khokhar from the School of Computer Science & Technology, Algoma University in Canada, they designed their experiamental programs after the infamous WannaCry ransomware so that the effects 
-## Ransomware behavior monitoring
 
 ## References:
 1. Diamantopoulos, Dionysios, et al. “WannaLaugh: A Configurable Ransomware Emulator - Learning to Mimic Malicious Storage Traces.” Proceedings of the 17th ACM International Systems and Storage Conference on ZZZ, ACM, Sept. 2024, pp. 118–31. Crossref, doi:10.1145/3688351.3689163.
