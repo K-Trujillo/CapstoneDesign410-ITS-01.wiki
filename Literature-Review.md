@@ -15,20 +15,21 @@ When it comes to educationally designed ransomware experiments, there are a few 
 
 WannaLaugh is an educational study of how ransomware that utilises Python controls to change access to the source code on Android. James Gu, Ahmed Sartaj, Mohammed Akram Taher Khan and Rashid Hussain Khokhar from the School of Computer Science & Technology, Algoma University in Canada, designed their experimental programs after the infamous WannaCry ransomware so that the effects could be studied by researchers.
 
-The JCSE, which is a computer science and engineering journal, has a study on ransomware that looks at how it's evolved and what safety measures are against the emerging ransomware threats. They are targeting various new attacks in there research
+The JCSE, which is a computer science and engineering journal, has a study on ransomware that looks at how it's evolved and what safety measures are against the emerging ransomware threats. They are exploring the workings of ransomware, they are seeing how popular ransomware has evolved and what its distinct characteristics are. In our project, we will be studying how the attack affects our environment after we study the process of our attack. Like their study, we will be looking how our attack affects the environment, for example if an attack on a single file could affect more than just the file.
 
 ## References:
 1. Diamantopoulos, Dionysios, et al. “WannaLaugh: A Configurable Ransomware Emulator - Learning to Mimic Malicious Storage Traces.” Proceedings of the 17th ACM International Systems and Storage Conference on ZZZ, ACM, Sept. 2024, pp. 118–31. Crossref, doi:10.1145/3688351.3689163.
 
 2. Gu, James, et al. “Design and Implementation of a Controlled Ransomware Framework for Educational Purposes Using Flutter Cryptographic APIs on Desktop PCs and Android Devices.” ArXiv.Org e-Print Archive, ArXiv, 16 Aug. 2025, https://arxiv.org/html/2508.11939v1.
 
+3. Maurya, A. K., et al. “Ransomware Evolution, Target and Safety Measures.” International Journal of Computer Sciences and Engineering, no. 1, ISROSET: International Scientific Research Organization for Science, Engineering and Technology, Jan. 2018, pp. 80–85. Crossref, doi:10.26438/ijcse/v6i1.8085.  
 1. https://www.varonis.com/blog/ransomware-statistics
 2. https://objectfirst.com/guides/ransomware/ransomware-defense-strategy/
 3. https://www.mdpi.com/2504-2289/7/3/143
 4. https://academic.oup.com/cybersecurity/article/6/1/tyaa023/6047253?login=true
 5. https://pmc.ncbi.nlm.nih.gov/articles/PMC8463105/
 6. https://www.researchgate.net/publication/347958333_An_empirical_study_of_ransomware_attacks_on_organizations_an_assessment_of_severity_and_salient_factors_affecting_vulnerability
-7. https://www.researchgate.net/publication/325777408_Ransomware_Evolution_Target_and_Safety_Measures
+
 8. https://www.isaca.org/resources/white-papers/2023/blueprint-for-ransomware-defense
 9. https://academic.oup.com/cybersecurity/article/10/1/tyae013/7723878?login=true
 10. https://www.mdpi.com/2078-2489/15/8/484
