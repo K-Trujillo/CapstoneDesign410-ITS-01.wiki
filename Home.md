@@ -8,7 +8,7 @@ Wiki
 [[Literature Review]]
 
 ## Methodology
-What to do and how to do it
+[[Methodology]]
 
 ## Progress Reports
 Deep dive into the topic
