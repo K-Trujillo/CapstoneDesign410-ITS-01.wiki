@@ -31,6 +31,10 @@ According to Infosecurity Magazine, the average ransomware demand in 2025 was $1
 2. Gu, James, et al. “Design and Implementation of a Controlled Ransomware Framework for Educational Purposes Using Flutter Cryptographic APIs on Desktop PCs and Android Devices.” ArXiv.Org e-Print Archive, ArXiv, 16 Aug. 2025, https://arxiv.org/html/2508.11939v1.
 
 3. Maurya, A. K., et al. “Ransomware Evolution, Target and Safety Measures.” International Journal of Computer Sciences and Engineering, no. 1, ISROSET: International Scientific Research Organization for Science, Engineering and Technology, Jan. 2018, pp. 80–85. Crossref, doi:10.26438/ijcse/v6i1.8085.  
+
+4. jnguyen. (2019, October 2). Ransomware Attack - What is it and How Does it Work? - Check Point Software. Check Point Software; Check Point Software. https://www.checkpoint.com/cyber-hub/threat-prevention/ransomware/
+
+5.
 1. https://www.varonis.com/blog/ransomware-statistics
 2. https://objectfirst.com/guides/ransomware/ransomware-defense-strategy/
 3. https://www.mdpi.com/2504-2289/7/3/143
