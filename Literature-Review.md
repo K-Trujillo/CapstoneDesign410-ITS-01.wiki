@@ -17,6 +17,12 @@ WannaLaugh is an educational study of how ransomware that utilises Python contro
 
 The JCSE, which is a computer science and engineering journal, has a study on ransomware that looks at how it's evolved and what safety measures are against the emerging ransomware threats. They are exploring the workings of ransomware, they are seeing how popular ransomware has evolved and what its distinct characteristics are. In our project, we will be studying how the attack affects our environment after we study the process of our attack. Like their study, we will be looking how our attack affects the environment, for example if an attack on a single file could affect more than just the file.
 
+Following the release of the 2025 Ransomware Report, Check Point Software, a leader in cybersecurity solutions, created an article focusing on the rise of Ransomware over the past few years. It explained how Ransomware works and how an attacker can quietly gain access to a machine and gradually encrypt files. It may start with one file, but over time, it can become more and more costly for the user. Once encryption is complete, the ransom is set, and the attacker has succeeded. As it grows, action must be taken to slow the rise.
+
+According to Infosecurity Magazine, the average ransomware demand in 2025 was $1.3 million, a stark increase from the $1000 in 2016. The prize for the attackers has greatly increased, and the lack of cyber hygiene does not help the cause. A lack of Multi-Factor Authentication, weak/reused passwords, and a lack of knowledge on what to look for can lead to a great attack vector. We believe that now is the time to act and to create something that can keep people secure
+
+
+
 ## References:
 1. Diamantopoulos, Dionysios, et al. “WannaLaugh: A Configurable Ransomware Emulator - Learning to Mimic Malicious Storage Traces.” Proceedings of the 17th ACM International Systems and Storage Conference on ZZZ, ACM, Sept. 2024, pp. 118–31. Crossref, doi:10.1145/3688351.3689163.
 
@@ -33,3 +39,5 @@ The JCSE, which is a computer science and engineering journal, has a study on ra
 8. https://www.isaca.org/resources/white-papers/2023/blueprint-for-ransomware-defense
 9. https://academic.oup.com/cybersecurity/article/10/1/tyae013/7723878?login=true
 10. https://www.mdpi.com/2078-2489/15/8/484
+11.https://www.checkpoint.com/cyber-hub/threat-prevention/ransomware
+12.https://www.infosecurity-magazine.com/news-features/why-ransomware-remains/
