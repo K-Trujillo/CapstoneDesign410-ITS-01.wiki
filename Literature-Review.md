@@ -19,7 +19,9 @@ The JCSE, which is a computer science and engineering journal, has a study on ra
 
 Following the release of the 2025 Ransomware Report, Check Point Software, a leader in cybersecurity solutions, created an article focusing on the rise of Ransomware over the past few years. It explained how Ransomware works and how an attacker can quietly gain access to a machine and gradually encrypt files. It may start with one file, but over time, it can become more and more costly for the user. Once encryption is complete, the ransom is set, and the attacker has succeeded. As it grows, action must be taken to slow the rise.
 
-According to Infosecurity Magazine, the average ransomware demand in 2025 was $1.3 million, a stark increase from the $1000 in 2016. The prize for the attackers has greatly increased, and the lack of cyber hygiene does not help the cause. A lack of Multi-Factor Authentication, weak/reused passwords, and a lack of knowledge on what to look for can lead to a great attack vector. We believe that now is the time to act and to create something that can keep people secure
+According to Infosecurity Magazine, the average ransomware demand in 2025 was $1.3 million, a stark increase from the $1000 in 2016. The prize for the attackers has greatly increased, and the lack of cyber hygiene does not help the cause. A lack of Multi-Factor Authentication, weak/reused passwords, and a lack of knowledge on what to look for can lead to a great attack vector. We believe that now is the time to act and to create something that can keep people secure.
+
+
 
 
 
