@@ -13,8 +13,6 @@ We will be using a pool of virtual machines to simulate our ransomware attack. W
 ## Our Goals
 Our goal is to create a simulation of a ransomware attack to analyze the effects of the attack and how it may impact organizations and enterprises. The simulation will be the main part of this project. We will create a closed environment where an adversary's device can simulate ransomware attacks on different devices or parts of the network.  
 
-Our ransomware script that is executable from the adversary device across the network
-
 ## Our Methods
 1. Obtain information and recommendations from those within the industry
 2. Obtain a secure environment to perform tests in
