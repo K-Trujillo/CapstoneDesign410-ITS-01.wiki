@@ -21,4 +21,5 @@ This states that even though this work was beneficial, our work is still going t
 
 ## Progress Reports
 Deep dive into the topic
+
 [[Progress Report 1 - Preliminary Work 1]]
