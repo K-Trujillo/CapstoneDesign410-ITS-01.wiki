@@ -14,6 +14,9 @@ This past week, we went over the resources that we needed in order to create an 
    - A DMZ network
    - A MGMT network (for our other main network)
 
+## Gameplan
+Create two main management networks: MGMT1 and MGMT2. MGMT2 will contain most of the vulnerabilities compared to MGMT1. The attacker machine will send an attack through MGMT2 to get to MGMT1 and lock up the files on MGMT1. This will demonstrate movement through the networks from the ransomware to harm both of the networks and serve as the main demo for the attack.
+
 ## Project Plan
 Documentation:
 [Methodology](https://github.com/K-Trujillo/CapstoneDesign410-ITS-01/wiki/Methodology)
