@@ -26,6 +26,6 @@ Deep dive into the topic
 
 [[Progress Report 2 - Getting Resources]]
 
-[[Progress Report 3 - Setting Up Environment]]
+[[Progress Report 3 - Setting Up Environment & Vulnerabilities]]
 
-[[Progress Report 4 - Creating Vulnerabilities]]
+[[Progress Report 4 - Script Execution & Demo]]
