@@ -1,0 +1,19 @@
+# Progress Report 2 - Getting Resources
+This past week, we went over the resources that we needed in order to create an environment to create our attack in.
+
+* Machines needed:
+   - One Kali Linux machine to act as an attacker
+   - Two Firewall routers to create two networks (management 1 and management 2)
+   - A machine running Ubuntu to use as a monitoring system to log any attempts at an attack
+   - A machine running Windows to act as a user's basic workstation (MGMT1)
+   - A machine running Rocky to act as a simple web server
+   - A machine running Arch to act as a user's basic workstation (MGMT2)
+* What networks we will have:
+   - A LAN network
+   - A WAN network (where our attacker will be)
+   - A DMZ network
+   - A MGMT network (for our other main network)
+
+## Project Plan
+Documentation:
+[Methodology](https://github.com/K-Trujillo/CapstoneDesign410-ITS-01/wiki/Methodology)
