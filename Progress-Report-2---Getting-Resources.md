@@ -17,6 +17,8 @@ This past week, we went over the resources that we needed in order to create an 
 ## Gameplan
 Create two main management networks: MGMT1 and MGMT2. MGMT2 will contain most of the vulnerabilities compared to MGMT1. The attacker machine will send an attack through MGMT2 to get to MGMT1 and lock up the files on MGMT1. This will demonstrate movement through the networks from the ransomware to harm both of the networks and serve as the main demo for the attack.
 
+There will be one member monitoring the attack and watching the logs being created during it. These logs will be parsed to see what the attacker is doing and which systems they are going through. Then, a software will be created after the attack to harden the network security for both MGMT1 and MGMT2. Afterwards, a second attack with the ransomware will be demonstrated with the new hardening system to see how far the attack is able to go before being stopped. Documentation will be created during both procedures.
+
 ## Project Plan
 Documentation:
 [Methodology](https://github.com/K-Trujillo/CapstoneDesign410-ITS-01/wiki/Methodology)
