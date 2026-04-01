@@ -12,6 +12,7 @@ What we're going to do:
 - Setup Wazuh to monitor both the Linux and Windows machine on the LAN
    - Create details before setting this up
 - Ensure that one machine is hardened, and another is weakened
+   - Create details for what is hardened and where the weaknesses are
 
 The attacker will create a simple ransomware script and exploit the weakened system to move laterally through the network. Each machine on the network will have a flag file that the ransomware will need to target to simulate valuable data. From there, the Wazuh will be monitoring the attack and taking documentation on what happens during it. Once the ransomware has reached the hardened target and encrypted the final files, the simulation will be stopped. The findings will be documented and the experiment will be repeated a few more times. From there, the data will be analyzed to see how an attacker may target an organization, and how an organization may respond to such an attack.
 
