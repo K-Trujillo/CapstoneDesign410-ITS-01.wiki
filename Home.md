@@ -28,4 +28,4 @@ Deep dive into the topic
 
 [[Progress Report 3 - Setting Up Environment & Vulnerabilities]]
 
-[[Progress Report 4 - Script Execution & Demo]]
+[[Progress Report 4 - Updated Gameplan & Research]]
