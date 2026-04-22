@@ -14,7 +14,7 @@ We will be using a pool of virtual machines to simulate our ransomware attack. W
 | Adversary System | Kali-Attacker | Kali Linux 2025 Workstation | 192.168.2.2/24 | 
 
 ## Our Goals
-Our goal is to create a simulation of a ransomware attack to analyze the effects of the attack and how it may impact organizations and enterprises. The simulation will be the main part of this project. We will create a closed environment where an adversary's device can simulate ransomware attacks on different devices or parts of the network.  
+Our goal is to create a simulation of a ransomware attack to study the process of the attack and how it may impact organizations and enterprise networks if they are not properly protected. The simulation will be the main part of this project. This will be a closed network environment where an adversary's device can simulate the social engineering attack and ransomware software injection. 
 
 ## So what will we do?
 1. Obtain information and recommendations from those within the industry
