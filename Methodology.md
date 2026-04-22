@@ -18,11 +18,12 @@ Our goal is to create a simulation of a ransomware attack to analyze the effects
 
 ## So what will we do?
 1. Obtain information and recommendations from those within the industry
-2. Obtain a secure environment to perform tests in
-3. Configure our tesing environment
+   - We met with Tim Byrd, the Chief Information Security Officer at M&T Bank, and told him about our plan. Our goal for the meeting was to explain our project, ask questions and hear suggestions about how we are designing our project. Check out his LinkedIn https://www.linkedin.com/in/timbyrd/
+1. Obtain a secure environment to perform tests
+3. Configure our testing environment
 4. Create our ransomware script
-5. Test our script against our isolated environment
+5. Test our script in our isolated environment
 6. Observe results and repeat tests
-7. Analyze results to compile into a paper summarizing our ransomware attack simulation
+7. Analyze results and compile them into a paper summarizing our ransomware attack simulation
 8. Demonstrate our test
 9. Present results of solutions and research
