@@ -1,5 +1,4 @@
 # CCC-410-ITS-01 Capstone Wiki
-Wiki
 
 ## Capstone Topic Ideas
 [[Topic Proposals]]
